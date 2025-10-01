@@ -1,0 +1,15 @@
+{
+  "context": {
+    "fileFiltering": {
+      "respectGitIgnore": false
+    }
+  },
+  "mcpServers": {
+    "context7": {
+      "httpUrl": "https://mcp.context7.com/mcp",
+      "headers": {
+        "CONTEXT7_API_KEY": "ctx7sk-cc091eb0-2e4c-4165-a671-fa31ab879dc9"
+      }
+    }
+  }
+}
