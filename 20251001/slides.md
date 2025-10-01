@@ -220,15 +220,6 @@ class: text-center
 </div>
 
 ---
-layout: center
-class: text-center
----
-
-# นี่คือสไลด์หน้า 7
-
-ข้อความทดสอบเพื่อดูว่าการเปลี่ยนแปลงถูกนำไปใช้หรือไม่
-
----
 
 <h1 v-motion-slide-top>🎫 Helpo - Anonymous Features</h1>
 
@@ -442,6 +433,21 @@ class: text-center
 
 <div class="mt-8">
   <img v-motion-fade-in src="/auct-content.png" class="mx-auto rounded-lg shadow-xl max-h-[400px] w-auto object-contain" />
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+<h1 v-motion-slide-top class="pt-8">☁️ AUCT Content - OpenAPI</h1>
+
+<div v-motion-fade-in class="text-lg text-orange-600 font-semibold mt-2 mb-4">
+  R2 Worker API Documentation
+</div>
+
+<div class="mt-2">
+  <img v-motion-fade-in src="/auct-content-open.png" class="mx-auto rounded-lg shadow-xl max-h-[380px] w-auto object-contain" />
 </div>
 
 ---
