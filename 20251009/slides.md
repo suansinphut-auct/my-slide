@@ -628,6 +628,7 @@ transition: slide-up
 
 | No. | Feature | Description | Status |
 |:---:|---------|:-----------:|:------:|
+| 0 | **Time Issue Fix** | แก้ไขปัญหาเวลาบันทึกข้อมูลไม่ตรงกับเวลาจริง | <span class="text-green-600">✅ ทำไปแล้ว</span> |
 | 1 | **Projects Development & Maintenance** | additional requirement | <span class="text-yellow-600">รอ requirement</span> |
 | 2 | **Rating System** | Customer review menu, Review by tickets | <span class="text-blue-600">รอพัฒนา</span> |
 | 3 | **Report System** | By Rating, By Department, By Service | <span class="text-blue-600">รอพัฒนา</span> |
