@@ -641,13 +641,6 @@ transition: slide-up
 <span class="text-yellow-700 font-semibold">🎯 เน้นการพัฒนา Projects Development & Maintenance ก่อน</span>
 </div>
 
-<div class="mt-4 bg-red-50 border-l-4 border-red-500 p-3 rounded-r-lg">
-<div class="flex items-center gap-2 mb-1">
-<span class="text-red-600 font-bold text-sm">⚠️ Known Issue</span>
-</div>
-<div class="text-xs text-red-700">ปัญหา: เวลาบันทึกข้อมูลไม่ตรงกับเวลาจริง</div>
-</div>
-
 </div>
 
 <style>
