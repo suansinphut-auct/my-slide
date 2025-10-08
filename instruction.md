@@ -1,31 +1,37 @@
-เอาละมาทำ slide สำหรับนำเสนอของสัปดาห์นี้กัน
-
-เน้นคำว่าสวยงามมาก ๆ หัวหน้าฉันซีเรียสเรื่องนี้
-หาองค์ประกอบมาตกแต่งด้วยนะ
-use context7 เพื่อดูและเลือกฟีเจอร์ต่าง ๆ เอามาทำ slides นะ
+ฉันใช้ slidev ทำ slides นะ
+ฝากนายไป init project ใน 20251009 นะ
 
 ------
-ฉันต้องการ slides ดังนี้ แบบสวยงามที่สุดตาม slidev ทำได้
+ฉันต้องการ slides ดังนี้ แบบสวยงามที่สุด เข้ากับเนื้อหาที่ฉันให้
+ฉันจะนำเสนอความคืบหน้าของ projects ที่ฉันทำ โดยในสัปดาห์นี้ฉันทำความคืบหน้าได้ดังนี้
 
-A - Intro (Suansinphut Weekly Update)
-0. Overview หัวข้อทั้งหมด
-1. Security Update
-- Github securitys
-- AuctlvieXERP Vulnerability Images
-2. SSO Process
-- ตารางสถานะปัจจุบัน
-@sso-plan แปลงเป็น ตาราง โดยที่ ปัจจุบันทำ Projects เสร็จแล้ว
-- ภาพ SSO and turntiles 
-- ภาพหน้า settings 
-3. Helpo
-ขึ้น UAT แล้วมีรายละเอียดคือ
-- Anonymous ticket - create ticket without login
-- Anonymous settings - set settings for anonymous tickets
-- Assignment reforms and queue tasks for better performance when create tickets
-- Agent can assign to multi department 
-4. AUCT Projects 
-- Postgres บน AUCTLabs มี SSL mode แบบ self certificate แล้ว ทั้ง AUCTVin และ AUCTBid 
-- Next Phrase wait for sneat finish the projects
-- n8n show case ?
+1. Security Pending Update
+- Helpo 
+    - CVE-2025-27515 
+- Service.auct.co.th
+    - จากเดิม 27 vulnerabilities (8 low, 5 moderate, 10 high, 4 critical)
+    - เหลือ 13 vulnerabilities (2 low, 2 moderate, 6 high, 3 critical)
+- Plan Next หาทางแก้ไขตัวโปรแกรมจริง
 
-Thank you.
+2. SSO & turntiles Process
+- ตารางสถานะปัจจุบัน (ลองดูใน /20251001/slides.md)
+- Projects ดำเนินการเสร็จแล้ว 
+    - ภาพแนวตั้งด้านซ้าย แสดง ภาพหน้า login
+    - ภาพด้านขวา แบ่งเป็น 2 ส่วน 
+        - ส่วนบน plugins turntiles settings
+        - ส่วนล่าง plugins microsoft sso settings
+- Service.auct.co.th อยู่ระหว่างดำเนินการ
+
+3. Helpo UAT
+- Upgrade to Laravel 10
+- แทนที่ 2 abandoned packages ด้วย 2 อันใหม่
+- Next Step Helpo 
+    ตารางกำหนดการของ helpo (ลองดูใน /20251001/slides.md)
+
+4. AUCT Projects
+- AUCT-Content - ภาพการ binding ของ auct-content จาก cloudflare r2 
+    - ภาพใหญ่ตรงกลางหน้าจอ ui ของ postman
+    - การจัดการไฟล์ต่าง ๆ ของ auct-content เรียบร้อยแล้ว
+- AUCTBid 
+    - Hyperdrive
+    - Revamp API ไปใช้ Hono แทน
