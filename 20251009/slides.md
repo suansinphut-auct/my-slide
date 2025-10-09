@@ -629,17 +629,19 @@ transition: slide-up
 | No. | Feature | Description | Status |
 |:---:|---------|:-----------:|:------:|
 | 0 | **Time Issue Fix** | แก้ไขปัญหาเวลาบันทึกข้อมูลไม่ตรงกับเวลาจริง | <span class="text-green-600">✅ ทำไปแล้ว</span> |
-| 1 | **Projects Development & Maintenance** | additional requirement | <span class="text-yellow-600">รอ requirement</span> |
-| 2 | **Rating System** | Customer review menu, Review by tickets | <span class="text-blue-600">รอพัฒนา</span> |
-| 3 | **Report System** | By Rating, By Department, By Service | <span class="text-blue-600">รอพัฒนา</span> |
-| 4 | **Database Table (IT Only)** | รอสอบถามการจัดการ inventory ในระบบ ticket | <span class="text-yellow-600">รอสอบถาม</span> |
-| 5 | **Custom Field** | Selector วันที่, Checkbox/Multi-Choice, Flow, Migration | <span class="text-blue-600">รอพัฒนา</span> |
-| 6 | **Approval Plan** | ระบบอนุมัติขั้นตอนการทำงาน | <span class="text-blue-600">รอพัฒนา</span> |
+| 1 | **HR - แก้ไขหัว Forms** | แก้ไขหัวข้อฟอร์มเรื่องร้องเรียน | <span class="text-blue-600">รอพัฒนา</span> |
+| 2 | **เปลี่ยนข้อความ** | เปลี่ยน "ลูกค้า (Customer)" เป็น "ผู้แจ้ง (Requester)" | <span class="text-blue-600">รอพัฒนา</span> |
+| 3 | **Projects Development & Maintenance** | additional requirement | <span class="text-yellow-600">รอ requirement</span> |
+| 4 | **Rating System** | Customer review menu, Review by tickets | <span class="text-blue-600">รอพัฒนา</span> |
+| 5 | **Report System** | By Rating, By Department, By Service | <span class="text-blue-600">รอพัฒนา</span> |
+| 6 | **Database Table (IT Only)** | รอสอบถามการจัดการ inventory ในระบบ ticket | <span class="text-yellow-600">รอสอบถาม</span> |
+| 7 | **Custom Field** | Selector วันที่, Checkbox/Multi-Choice, Flow, Migration | <span class="text-blue-600">รอพัฒนา</span> |
+| 8 | **Approval Plan** | ระบบอนุมัติขั้นตอนการทำงาน | <span class="text-blue-600">รอพัฒนา</span> |
 
 </div>
 
 <div class="mt-4 text-xs text-center">
-<span class="text-yellow-700 font-semibold">🎯 เน้นการพัฒนา Projects Development & Maintenance ก่อน</span>
+<span class="text-yellow-700 font-semibold">🎯 รอการตัดสินใจ</span>
 </div>
 
 </div>
